@@ -21,6 +21,19 @@ class LinkedList {
 
         currentNode.nextNode = newNode;
     }
+
+    prepend(value) {
+        const newNode = new Node (value);
+
+        if (this.head === null) {
+            this.head = newNode;
+            return
+        }
+        //first connect the new node in the list
+        newNode.nextNode = this.head;
+        //then make the new node the head
+        this.head = newNode;
+    }
 }
 
 export { LinkedList };
