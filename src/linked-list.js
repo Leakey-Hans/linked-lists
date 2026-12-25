@@ -34,6 +34,18 @@ class LinkedList {
         //then make the new node the head
         this.head = newNode;
     }
+
+    size() {
+        let count = 0;
+        
+        let currentNode = this.head;
+
+        while (currentNode !== null) {
+            count++
+            currentNode = currentNode.nextNode; //so our node moves
+        }
+        return count
+    }
 }
 
 export { LinkedList };
