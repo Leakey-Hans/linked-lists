@@ -46,6 +46,30 @@ class LinkedList {
         }
         return count
     }
+
+    head() {
+        let currentNode = this.head;
+
+        if (currentNode === null) {
+            return undefined;
+        } else {
+            return currentNode;
+        }
+    }
+
+    tail() {
+        if(this.head === null) {
+            return undefined;
+        }
+        
+        let currentNode = this.head;
+
+        while(currentNode.nextNode !== null) {
+            currentNode = currentNode.nextNode;
+        }
+
+        return currentNode;
+    }
 }
 
 export { LinkedList };
