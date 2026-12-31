@@ -61,7 +61,7 @@ class LinkedList {
         if(this.head === null) {
             return undefined;
         }
-        
+
         let currentNode = this.head;
 
         while(currentNode.nextNode !== null) {
@@ -70,6 +70,24 @@ class LinkedList {
 
         return currentNode;
     }
+
+    at(index) {
+        let currentNode = this.head;
+        let count = 0;
+
+        while (count < index && currentNode !== null) {
+            currentNode = currentNode.nextNode;
+            count++;
+        }
+
+        if (currentNode === null) {
+            return undefined;
+        }
+
+        return currentNode;
+    }
+
+    
 }
 
 export { LinkedList };
