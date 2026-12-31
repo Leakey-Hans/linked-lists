@@ -87,6 +87,18 @@ class LinkedList {
         return currentNode;
     }
 
+    shift() {
+        if (this.head === null) {
+            return undefined;
+        }
+
+        let removedNode = this.head;
+
+        this.head = this.head.nextNode;
+
+        return removedNode;
+    }
+
     pop() {
         if (this.head === null) {
             return undefined;
@@ -111,7 +123,7 @@ class LinkedList {
         return currentNode;
     }
 
-    
+
 
     contains(value) {
         if (this.head === null) {
