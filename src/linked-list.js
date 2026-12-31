@@ -87,7 +87,29 @@ class LinkedList {
         return currentNode;
     }
 
-    
+    pop() {
+        if (this.head === null) {
+            return undefined;
+        }
+
+        if (this.head.nextNode === null) {
+            let returnNode = this.head;
+            this.head = null;
+            return returnNode;
+        }
+
+        let currentNode = this.head;
+        let previousNode = null;
+
+        while (currentNode.nextNode !== null) {
+            previousNode = currentNode;
+            currentNode = currentNode.nextNode;
+        }
+
+        previousNode.nextNode = null;
+
+        return currentNode;
+    }
 }
 
 export { LinkedList };
