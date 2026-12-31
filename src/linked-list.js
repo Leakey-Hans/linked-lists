@@ -111,6 +111,8 @@ class LinkedList {
         return currentNode;
     }
 
+    
+
     contains(value) {
         if (this.head === null) {
             return false;
@@ -145,6 +147,23 @@ class LinkedList {
             }
         }
         return -1;
+    }
+
+    toString() {
+        if (this.head === null) {
+            return "null";
+        }
+
+        let result = '';
+
+        let currentNode = this.head;
+
+        while(currentNode !== null) {
+            result += `( ${currentNode.value} ) -> `;
+            currentNode = currentNode.nextNode;
+        }
+
+        return result += "null";
     }
 }
 
