@@ -1,4 +1,4 @@
-import { LinkedList } from "./src/linked-list";
+import { LinkedList } from "./src/linked-list.js";
 
 const list = new LinkedList();
 
