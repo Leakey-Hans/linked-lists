@@ -110,6 +110,23 @@ class LinkedList {
 
         return currentNode;
     }
+
+    contains(value) {
+        if (this.head === null) {
+            return false;
+        }
+
+        let currentNode = this.head;
+
+        while (currentNode !== null) {
+            if (currentNode.value === value) {
+                return true;
+            } else {
+                currentNode = currentNode.nextNode;
+            }
+        }
+        return false;
+    }
 }
 
 export { LinkedList };
