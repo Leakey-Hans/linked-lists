@@ -127,6 +127,25 @@ class LinkedList {
         }
         return false;
     }
+
+    findIndex(value) {
+        if (this.head === null) {
+            return -1;
+        }
+
+        let currentNode = this.head;
+        let count = 0;
+
+        while (currentNode !== null) {
+            if (currentNode.value === value) {
+                return count;
+            } else {
+                count++;
+                currentNode = currentNode.nextNode;
+            }
+        }
+        return -1;
+    }
 }
 
 export { LinkedList };
